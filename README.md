@@ -72,11 +72,18 @@ Prodigi is a global print-on-demand and dropshipping platform that connects merc
 
 Everything profiled for Prodigi is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/prodigi/](https://apis.io/providers/prodigi/)** — or go straight to one of the APIs or properties below.
 
-### APIs (3)
+### APIs (10)
 
 - [Prodigi Orders API](https://apis.io/apis/prodigi/prodigi-orders-api/) — Create, retrieve, list, and act on print orders.
 - [Prodigi Products API](https://apis.io/apis/prodigi/prodigi-products-api/) — Query the product catalogue by SKU.
 - [Prodigi Quotes API](https://apis.io/apis/prodigi/prodigi-quotes-api/) — Request pricing and shipping breakdowns before ordering.
+- [Prodigi Assets API](https://apis.io/apis/prodigi/prodigi-assets-api/) — Upload or import artwork, check print suitability, and generate transformations and mockups.
+- [Prodigi Billing API](https://apis.io/apis/prodigi/prodigi-billing-api/) — List account invoices and download their documents. Read-only.
+- [Prodigi Catalogue API](https://apis.io/apis/prodigi/prodigi-catalogue-api/) — Browse Prodigi's printable range, SKUs, sizes, print areas, and attributes. Read-only; use Quotes for costs.
+- [Prodigi Configuration API](https://apis.io/apis/prodigi/prodigi-configuration-api/) — Manage your account profile, order pause window, email preferences, tax identifiers, and branding sets.
+- [Prodigi Sales Channels API](https://apis.io/apis/prodigi/prodigi-sales-channels-api/) — Manage connected stores, synced products and orders, catalogue mappings, automatic fulfilment, and listings.
+- [Prodigi Shipments API](https://apis.io/apis/prodigi/prodigi-shipments-api/) — Read shipment and tracking details. Find shipment IDs through `/orders/{orderId}/shipments`.
+- [Prodigi Webhooks API](https://apis.io/apis/prodigi/prodigi-webhooks-api/) — Receive signed event updates at your HTTPS endpoint. Save the signing secret and test delivery with `:ping`. See `WebhookPayload` for signature…
 
 ### Published properties
 
@@ -88,6 +95,26 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Prodigi Agentic Access](https://apis.io/agentic-access/prodigi/prodigi-agentic-access/)
 
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [ActionOutcomeResponse](https://apis.io/schemas/prodigi/prodigi-action-outcome-response/)
+- [CreateOrderRequest](https://apis.io/schemas/prodigi/prodigi-create-order-request/)
+- [OrderActionsResponse](https://apis.io/schemas/prodigi/prodigi-order-actions-response/)
+- [OrderListResponse](https://apis.io/schemas/prodigi/prodigi-order-list-response/)
+- [ProductDetailsResponse](https://apis.io/schemas/prodigi/prodigi-product-details-response/)
+- [QuoteRequest](https://apis.io/schemas/prodigi/prodigi-quote-request/)
+- [QuoteResponse](https://apis.io/schemas/prodigi/prodigi-quote-response/)
+- [Recipient](https://apis.io/schemas/prodigi/prodigi-recipient/)
+- [ShippingMethod](https://apis.io/schemas/prodigi/prodigi-shipping-method/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Prodigi Context](https://apis.io/jsonld/prodigi/prodigi-context/)
+
 #### Collections (4)
 
 Postman and Open Collection request collections.
@@ -96,6 +123,12 @@ Postman and Open Collection request collections.
 - [Prodigi Print Orders API](https://apis.io/collections/prodigi/open-prodigi-orders-api/)
 - [Prodigi Print Orders Products API](https://apis.io/collections/prodigi/open-prodigi-products-api/)
 - [Prodigi Print Orders Quotes API](https://apis.io/collections/prodigi/open-prodigi-quotes-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Prodigi API Rules](https://apis.io/rules/prodigi/prodigi-rules/)
 
 #### Security (2)
 
@@ -128,23 +161,27 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.prodigi.com)
 - [Documentation](https://www.prodigi.com/print-api/docs/)
+- [Getting started](https://www.prodigi.com/getting-started/)
+- [Support](https://www.prodigi.com/wix-print-on-demand/support/)
 - [Blog](https://www.prodigi.com/blog/)
+- [Terms of service](https://www.prodigi.com/terms-of-use/)
+- [Privacy policy](https://www.prodigi.com/privacy-and-cookie-policy/)
 - [GitHub](https://github.com/Prodigi-Group)
 
 ## API Evangelist rating
 
-**Kin Score 26.3** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 28.8** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 49.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 53.8 |
+| Contract governance | 13.6 |
+| Operational transparency | 9.5 |
 | Developer ergonomics | 32.1 |
-| Access clarity | 5.3 |
+| Access clarity | 4.3 |
 
-**Agent readiness 26.1** — agent-aware
+**Agent readiness 28.1** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -160,15 +197,22 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Event Surface Described | — |
 | Agent Skills | — |
 | Well Known Catalog | — |
-| Consent Identity | — |
+| Consent Identity | signal |
 | Agent Card | — |
 | Dry Run Mode | — |
 | Delegated Identity | — |
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 11.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 5.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/prodigi/](https://apis.io/providers/prodigi/).
 
