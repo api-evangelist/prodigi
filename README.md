@@ -89,25 +89,48 @@ Everything profiled for Prodigi is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
+#### AsyncAPI (1)
+
+Event-driven and webhook contracts.
+
+- [Prodigi Webhooks](https://apis.io/asyncapis/prodigi/prodigi-webhooks/)
+
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Prodigi Agentic Access](https://apis.io/agentic-access/prodigi/prodigi-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (43)
 
 The data models the API reads and writes.
 
 - [ActionOutcomeResponse](https://apis.io/schemas/prodigi/prodigi-action-outcome-response/)
+- [AssetCreateRequest](https://apis.io/schemas/prodigi/prodigi-asset-create-request/)
+- [AssetCreateResponse](https://apis.io/schemas/prodigi/prodigi-asset-create-response/)
+- [AssetListResponse](https://apis.io/schemas/prodigi/prodigi-asset-list-response/)
+- [AssetTransformationCreateRequest](https://apis.io/schemas/prodigi/prodigi-asset-transformation-create-request/)
+- [AssetTransformationListResponse](https://apis.io/schemas/prodigi/prodigi-asset-transformation-list-response/)
+- [BrandingCreateRequest](https://apis.io/schemas/prodigi/prodigi-branding-create-request/)
+- [BrandingListResponse](https://apis.io/schemas/prodigi/prodigi-branding-list-response/)
+- [BrandingUpdateRequest](https://apis.io/schemas/prodigi/prodigi-branding-update-request/)
+- [CatalogueAttributeListResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-attribute-list-response/)
+- [CatalogueCategoryListResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-category-list-response/)
+- [CatalogueProductListResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-product-list-response/)
+- [CatalogueSearchResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-search-response/)
+- [CatalogueVariantListResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-variant-list-response/)
+- [CatalogueVariantSpineResponse](https://apis.io/schemas/prodigi/prodigi-catalogue-variant-spine-response/)
 - [CreateOrderRequest](https://apis.io/schemas/prodigi/prodigi-create-order-request/)
-- [OrderActionsResponse](https://apis.io/schemas/prodigi/prodigi-order-actions-response/)
-- [OrderListResponse](https://apis.io/schemas/prodigi/prodigi-order-list-response/)
-- [ProductDetailsResponse](https://apis.io/schemas/prodigi/prodigi-product-details-response/)
-- [QuoteRequest](https://apis.io/schemas/prodigi/prodigi-quote-request/)
-- [QuoteResponse](https://apis.io/schemas/prodigi/prodigi-quote-response/)
-- [Recipient](https://apis.io/schemas/prodigi/prodigi-recipient/)
-- [ShippingMethod](https://apis.io/schemas/prodigi/prodigi-shipping-method/)
+- [InvoiceDownloadLinksRequest](https://apis.io/schemas/prodigi/prodigi-invoice-download-links-request/)
+- [InvoiceDownloadLinksResponse](https://apis.io/schemas/prodigi/prodigi-invoice-download-links-response/)
+- [InvoiceListResponse](https://apis.io/schemas/prodigi/prodigi-invoice-list-response/)
+- [ListingCreateRequest](https://apis.io/schemas/prodigi/prodigi-listing-create-request/)
+- [ListingListResponse](https://apis.io/schemas/prodigi/prodigi-listing-list-response/)
+- [ListingUpdateRequest](https://apis.io/schemas/prodigi/prodigi-listing-update-request/)
+- [MerchantSettingsResponse](https://apis.io/schemas/prodigi/prodigi-merchant-settings-response/)
+- [MerchantSettingsUpdateRequest](https://apis.io/schemas/prodigi/prodigi-merchant-settings-update-request/)
+- [MockupListResponse](https://apis.io/schemas/prodigi/prodigi-mockup-list-response/)
+- …and 18 more published on APIs.io
 
 #### JSON-LD (1)
 
